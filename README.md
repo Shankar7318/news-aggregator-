@@ -211,11 +211,3 @@ See [IMPLEMENTATION_ROADMAP.md](./IMPLEMENTATION_ROADMAP.md) for detailed phase-
 - Production deployment
 - Advanced features
 
-## 📞 Contact
-
-For questions or support, please open an issue on GitHub.
-
----
-
-**Built with ❤️ for FAANG interviews**
-
