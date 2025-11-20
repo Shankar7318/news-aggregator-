@@ -1,6 +1,6 @@
 # 🚀 AI-Powered News Aggregator Platform
 
-A production-ready, FAANG-level news aggregation platform that uses AI/ML to fetch, summarize, categorize, and personalize real-time news from multiple sources.
+A  news aggregation platform that uses AI/ML to fetch, summarize, categorize, and personalize real-time news from multiple sources.
 
 ## ✨ Features
 
@@ -91,7 +91,7 @@ news-aggregator/
 
 1. **Clone the repository**
 ```bash
-git clone <repository-url>
+git clone https://github.com/Shankar7318/news-aggregator-.git
 cd news-aggregator
 ```
 
